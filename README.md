@@ -24,7 +24,7 @@ _TODO: дописать, когда будет готов MVP._
 
 ```bash
 cmake -S . -B build -G Ninja -DCMAKE_BUILD_TYPE=Release
-cmake --build bulid
+cmake --build build
 ```
 
 Тесты:
