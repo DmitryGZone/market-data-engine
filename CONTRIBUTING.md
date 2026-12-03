@@ -1,13 +1,16 @@
 # Как мы работаем
 
 ## Задачи
-- Все задачи — в GitHub Issues. ID задачи `MDE-N` — в заголовке issue.
+- Все задачи — в GitHub Issues. ID задачи — номер issue на GitHub (`#N`).
+  Номер присваивает GitHub по порядку создания; заранее его не придумываем.
+- Заголовок issue — суть задачи, без префиксов и номеров.
 - Метки: `feature`, `bug`, `tech-debt`, `question`, `good first issue`. Вехи — по спринтам.
 - Взял задачу — назначь issue на себя и сообщи в чате.
 
 ## Ветки
 - `main` защищена: изменения только через pull request.
-- Имя ветки: `feature/MDE-4-file-scanner`, `fix/MDE-31-bom-header`, `docs/...`, `chore/...`.
+- Имя ветки: `<тип>/<номер issue>-<коротко>`, например `feature/4-file-scanner`,
+  `fix/31-bom-header`, `docs/...`, `chore/...`.
 - Одна задача — одна ветка — один PR.
 
 ## Коммиты
