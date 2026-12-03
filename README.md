@@ -22,15 +22,34 @@ _TODO: дописать, когда будет готов MVP._
 
 ## Сборка проекта
 
+### Release
+
+Сборка:
+
 ```bash
-cmake -S . -B build -G Ninja -DCMAKE_BUILD_TYPE=Release
-cmake --build build
+cmake -S . -B build/release -G Ninja -DCMAKE_BUILD_TYPE=Release
+cmake --build build/release
 ```
 
 Тесты:
 
 ```bash
-ctest --test-dir build --output-on-failure
+ctest --test-dir build/release --output-on-failure
+```
+
+### Debug
+
+Сборка:
+
+```bash
+cmake -S . -B build/debug -G Ninja -DCMAKE_BUILD_TYPE=Debug
+cmake --build build/debug
+```
+
+Тесты:
+
+```bash
+ctest --test-dir build/debug --output-on-failure
 ```
 
 ## Запуск приложения
