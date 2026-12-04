@@ -22,21 +22,6 @@ _TODO: дописать, когда будет готов MVP._
 
 ## Сборка проекта
 
-### Release
-
-Сборка:
-
-```bash
-cmake -S . -B build/release -G Ninja -DCMAKE_BUILD_TYPE=Release
-cmake --build build/release
-```
-
-Тесты:
-
-```bash
-ctest --test-dir build/release --output-on-failure
-```
-
 ### Debug
 
 Сборка:
@@ -52,11 +37,32 @@ cmake --build build/debug
 ctest --test-dir build/debug --output-on-failure
 ```
 
+### Release
+
+Сборка:
+
+```bash
+cmake -S . -B build/release -G Ninja -DCMAKE_BUILD_TYPE=Release
+cmake --build build/release
+```
+
+Тесты:
+
+```bash
+ctest --test-dir build/release --output-on-failure
+```
+
+- Если не используется Ninja, необходимо убрать флаг -G Ninja.
+- Если у вас осталась старая папка build от предыдущей конфигурации, её можно удалить (rm -rf build), чтобы избежать путаницы. Это не обязательно — новые инструкции используют изолированные папки build/release и build/debug.
+
 ## Запуск приложения
 
 ```bash
-./build/csv_median_calculator -config config.toml
+./build/release/csv_median_calculator -config config.toml
 ```
+
+- Команда применяется для запуска сборки Release, для запуска сборки Debug выбрать папку: ./build/release/csv_median_calculator
+
 
 _TODO: описать поведение без аргументов (MDE-3)._
 
