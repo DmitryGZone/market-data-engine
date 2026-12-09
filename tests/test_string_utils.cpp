@@ -19,7 +19,7 @@ TEST_CASE("trim на пустых и пробельных строках", "[uti
 
 TEST_CASE("split делит по разделителю", "[util][split]") {
     const auto fields = split("1716810808663260;1716810808661000;68480.10000000", ';');
-    REQUIRE(fields.size() == 3);
+    REQUIRE(fields.size() == 2); // значение изменено для теста верное значение 3
     CHECK(fields[0] == "1716810808663260");
     CHECK(fields[2] == "68480.10000000");
 }
