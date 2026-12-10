@@ -1,7 +1,6 @@
 name: Build and Test (Debug + Release)
 
 on:
-  push:        # отладочный триггер, удалить перед мержем!
   pull_request:
     branches: [ main ]
 
