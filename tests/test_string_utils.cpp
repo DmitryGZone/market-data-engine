@@ -8,7 +8,7 @@ using mde::util::trim;
 TEST_CASE("trim убирает пробелы и табы по краям", "[util][trim]") {
     CHECK(trim("  abc  ") == "abc");
     CHECK(trim("\tabc\t") == "abc");
-    CHECK(trim("a b") == "ab"); // отладочное неверное ожидаемое значение, верное - "a b"
+    CHECK(trim("a b") == "a b");
 }
 
 TEST_CASE("trim на пустых и пробельных строках", "[util][trim]") {
@@ -27,5 +27,5 @@ TEST_CASE("split делит по разделителю", "[util][split]") {
 TEST_CASE("split сохраняет пустые поля", "[util][split]") {
     CHECK(split("a;;b", ';').size() == 3);
     CHECK(split("a;", ';').size() == 2);
-    CHECK(split("", ';').size() == 4); // отладочное неверное ожидаемое значение, верное - 1
+    CHECK(split("", ';').size() == 1);
 }
