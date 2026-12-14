@@ -21,3 +21,4 @@ jobs:
 
       - name: Test (${{ matrix.build_type }})
         run: ctest --test-dir build/${{ matrix.build_type }} --output-on-failure
+        
