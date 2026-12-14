@@ -8,6 +8,7 @@ jobs:
   build-and-test:
     runs-on: ubuntu-24.04
     strategy:
+      fail-fast: false
       matrix:
         build_type: [Debug, Release]
     steps:
@@ -21,4 +22,3 @@ jobs:
 
       - name: Test (${{ matrix.build_type }})
         run: ctest --test-dir build/${{ matrix.build_type }} --output-on-failure
-        
