@@ -66,6 +66,10 @@ ctest --test-dir build/release --output-on-failure
 
 _TODO: описать поведение без аргументов (MDE-3)._
 
+## Разработка
+
+В репозитории настроен CI на GitHub Actions: каждый Pull Request в `main` автоматически запускает сборку проекта и тесты в двух конфигурациях — Debug и Release (Ubuntu 24.04, GCC 14). Слияние PR блокируется, пока обе проверки не станут зелёными.
+
 ## Формат конфигурации
 
 См. [config.toml](config.toml) и specs.md, раздел 2.2.
