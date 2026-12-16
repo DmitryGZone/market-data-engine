@@ -3,9 +3,12 @@
 
 #include <spdlog/spdlog.h>
 
+#include "util/logger.hpp"
+
 int main(int /*argc*/, char* /*argv*/[]) {
-    // Формат как в specs.md, раздел 5.3.
-    spdlog::set_pattern("[%Y-%m-%d %H:%M:%S.%e] [%l] %v");
+    // Логгер нужен с первой строки, ещё до чтения конфига: ошибки загрузки конфига тоже надо куда-то писать.
+    // TODO(#11): после load_config переинициализировать из parse_logging_settings(<таблица конфига>).
+    mde::util::init_logger(mde::util::LoggingSettings{});
 
     // Последний рубеж: по ТЗ приложение не должно падать ни на каких входных данных.
     // Модули возвращают ошибки через std::expected; сюда должны долетать только неожиданные исключения.

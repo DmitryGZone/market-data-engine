@@ -23,6 +23,7 @@ include(cmake/Dependencies.cmake)
 add_library(mde_core STATIC
     src/config/config.cpp
     src/io/file_scanner.cpp
+    src/util/logger.cpp
     src/util/string_utils.cpp
 )
 target_include_directories(mde_core PUBLIC ${CMAKE_CURRENT_SOURCE_DIR}/src)
