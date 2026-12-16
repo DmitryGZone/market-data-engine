@@ -72,6 +72,15 @@ _TODO: описать поведение без аргументов (MDE-3)._
 
 _TODO: описать все параметры (MDE-3)._
 
+### Секция `[logging]` (необязательная)
+
+- `level` — минимальный уровень сообщений: `trace`, `debug`, `info`, `warn`, `error`, `critical`, `off`.
+  По умолчанию `info`.
+- `pattern` — шаблон строки лога в [синтаксисе spdlog](https://github.com/gabime/spdlog/wiki/Custom-formatting).
+  По умолчанию `[%Y-%m-%d %H:%M:%S.%e] [%l] %v` (specs.md, раздел 5.3).
+
+Сообщения уровня `error` и `critical` пишутся в stderr, остальные — в stdout.
+
 ## Примеры
 
 Маленькие входные файлы — в `examples/input/`.
