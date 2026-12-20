@@ -7,3 +7,11 @@
 
     # Список масок имен файлов для фильтрации
     filename_mask = ['level', 'trade']
+
+# Необязательная секция: без неё уровень info и формат из specs.md, раздел 5.3.
+# [logging]
+#     # trace, debug, info, warn, error, critical, off
+#     level = 'info'
+#
+#     # Шаблон строки в синтаксисе spdlog
+#     pattern = '[%Y-%m-%d %H:%M:%S.%e] [%l] %v'
